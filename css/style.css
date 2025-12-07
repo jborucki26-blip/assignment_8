@@ -1,6 +1,21 @@
-.selected {
-    background-color: #007bff;
-    color: white;
-    border-color: #007bff;
+body {
+  font-family: 'Arial', sans-serif;
 }
-  
+
+h1 {
+  font-weight: bold;
+}
+
+.answer-btn {
+  margin: 5px;
+}
+
+.answer-btn.selected {
+  background-color: #0d6efd;
+  color: white;
+}
+
+#result-container {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
