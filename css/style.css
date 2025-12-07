@@ -8,11 +8,13 @@ h1 {
 
 .answer-btn {
   margin: 5px;
+  transition: 0.3s;
 }
 
 .answer-btn.selected {
   background-color: #0d6efd;
   color: white;
+  border-color:#0d6efd
 }
 
 #result-container {
